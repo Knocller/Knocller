@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Rohan Dube
 
-<!--
-**Knocller/Knocller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate focused on data science and AI, machine learning, generative AI, and Power BI.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Student Dropout Prediction](https://github.com/Knocller/student-dropout-prediction): comparing models and addressing class imbalance.
+- [AI Research Paper Explainer](https://github.com/Knocller/ai-research-paper-explainer): a RAG-based explainer and study kit generator.
+- [Tomato Leaf Disease Classification](https://github.com/Knocller/Tomato-Leaf-Disease-Classification): a CNN classifier for 10 leaf categories.
+- [Power BI Sales Analysis Dashboard](https://github.com/Knocller/power-bi-sales-analysis-dashboard): an interactive dashboard for sales performance and trends.
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/rohan-dube-/)
